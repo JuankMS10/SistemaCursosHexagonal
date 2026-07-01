@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaCursos.Api/SistemaCursos.Api.csproj" />
+  <Project Path="SistemaCursos.Application/SistemaCursos.Application.csproj" />
+  <Project Path="SistemaCursos.Domain/SistemaCursos.Domain.csproj" />
+  <Project Path="SistemaCursos.Infrastructure/SistemaCursos.Infrastructure.csproj" />
+</Solution>

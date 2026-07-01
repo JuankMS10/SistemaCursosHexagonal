@@ -1,0 +1,6 @@
+@SistemaCursosHexagonal_HostAddress = http://localhost:5121
+
+GET {{SistemaCursosHexagonal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
